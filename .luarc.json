@@ -1,0 +1,11 @@
+{
+  "Lua": {
+    "diagnostics": {
+      "globals": ["vim", "my_global"]
+    },
+    "workspace": {
+      "library": ["./lua", "/usr/share/nvim/runtime/lua"]
+    }
+  }
+}
+
