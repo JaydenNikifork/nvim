@@ -33,18 +33,24 @@ return {
         },
       },
       sort_function = function (a, b)
-        if a.type == b.type and a.type == "directory" then
-          return a.path < b.path
+        local a_path = a.path or ""
+        local b_path = b.path or ""
+
+        local a_type = a.type or ""
+        local b_type = b.type or ""
+
+        if a_type == b_type and a_type == "directory" then
+          return a_path < b_path
         end
 
-        if a.type == "directory" then return true
-        elseif a.type == "directory" then return false
+        if a_type == "directory" then return true
+        elseif b_type == "directory" then return false
         end
 
-        local a_ext = a.path:match("%.(%w+)$") or ""
-        local b_ext = b.path:match("%.(%w+)$") or ""
+        local a_ext = a_path:match("%.(%w+)$") or ""
+        local b_ext = b_path:match("%.(%w+)$") or ""
 
-        if a_ext == b_ext then return a.path < b.path
+        if a_ext == b_ext then return a_path < b_path
         else return a_ext < b_ext
         end
       end

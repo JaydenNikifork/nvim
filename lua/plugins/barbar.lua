@@ -19,7 +19,8 @@ return {
     vim.keymap.set('n', bindings.barbarBufferGoto5, ':BufferGoto 5<CR>')
     vim.keymap.set('n', bindings.barbarBufferGoto6, ':BufferGoto 6<CR>')
     vim.keymap.set('n', bindings.barbarBufferGoto7, ':BufferGoto 7<CR>')
-    vim.keymap.set('n', bindings.barbarBufferClose, ':BufferClose!<CR>')
+    vim.keymap.set('n', bindings.barbarBufferClose, ':BufferClose<CR>')
+    vim.keymap.set('n', bindings.barbarBufferCloseForce, ':BufferClose!<CR>')
   end,
   opts = {
     -- lazy.nvim will automatically call setup for you. put your options here, anything missing will use the default:

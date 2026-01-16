@@ -17,6 +17,7 @@ return {
       builtin.find_files()
     end , { desc = 'Find Files' })
     vim.keymap.set('n', '<leader>fg', function ()
+      builtin.live_grep()
     end, { desc = 'Search Text' })
     vim.keymap.set('n', '<leader>fb', builtin.buffers, { desc = 'Find Buffers' })
   end

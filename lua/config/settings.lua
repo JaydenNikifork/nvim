@@ -5,6 +5,7 @@ vim.api.nvim_set_keymap("t", "<Esc>", "<C-\\><C-n>", { noremap = true, silent = 
 vim.keymap.set("n", "<leader>t", function () vim.cmd(":terminal") end)
 vim.keymap.set("n", "<leader>/", "<cmd>lua require('Comment.api').toggle.linewise.current()<CR>")
 vim.keymap.set("v", "<leader>/", "<ESC><cmd>lua require('Comment.api').toggle.linewise(vim.fn.visualmode())<CR>")
+vim.keymap.set('n', '<leader>i', vim.lsp.buf.hover, { desc = "Show hover info" })
 
 
 vim.fn.sign_define("DiagnosticSignError", { text = "", texthl = "DiagnosticError" })

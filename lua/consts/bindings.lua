@@ -13,4 +13,5 @@ return {
   barbarBufferGoto6 = '<leader>6',
   barbarBufferGoto7 = '<leader>7',
   barbarBufferClose = '<leader><BS>',
+  barbarBufferCloseForce = '<leader><Del>',
 }

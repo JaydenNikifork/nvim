@@ -15,6 +15,7 @@ return {
         ["<CR>"] = cmp.mapping.confirm({ select = true }),
         ["<C-k>"] = cmp.mapping.select_prev_item(),
         ["<C-j>"] = cmp.mapping.select_next_item(),
+        ["tab"] = cmp.mapping.select_next_item(),
       }),
 
       sources = {
@@ -25,3 +26,4 @@ return {
     })
   end,
 }
+
